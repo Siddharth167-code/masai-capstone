@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic
+chromadb
+sentence-transformers
+scikit-learn
+numpy
+joblib
+transformers
+torch
